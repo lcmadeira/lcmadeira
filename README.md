@@ -6,7 +6,7 @@
 
 A maior parte dos projetos é privada; no portfólio fica o que cada um resolve e como funciona.
 
-**Uso**: Python · JavaScript · Bash · SQLite · Docker · Linux · GitHub Actions· Claude Code
+**Uso**: Python · JavaScript · Bash · SQLite · Docker · Linux · GitHub Actions · Claude Code
 
 ---
 
