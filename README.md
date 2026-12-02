@@ -1,4 +1,4 @@
-### Olá 👋 automação, monitorização e infraestrutura própria, a partir de Évora
+### Olá 👋
 
 - 🌐 **Portfólio**: [lcmadeira.github.io](https://lcmadeira.github.io/) · [English](https://lcmadeira.github.io/en/)
 - 📊 **Painel Pessoal · Portugal**: [lcmadeira.github.io/dash](https://lcmadeira.github.io/dash/), indicadores de Portugal, dos mercados e da atualidade numa só página, com a fonte e a data de cada dado ([código](https://github.com/lcmadeira/dash))
